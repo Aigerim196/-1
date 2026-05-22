@@ -1,0 +1,23 @@
+
+.teachers__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+.teacher-card { overflow: hidden; padding: 0; }
+.teacher-card__img-wrap {
+  overflow: hidden;
+  aspect-ratio: 1;
+}
+.teacher-card__img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.teacher-card:hover .teacher-card__img-wrap img {
+  transform: scale(1.08);
+}
+.teacher-card__body { padding: 1.25rem; }
+.teacher-card__body h3 { font-size: 1.05rem; margin-bottom: 0.25rem; }
+.teacher-card__body p { color: var(--blue-600); font-size: 0.9rem; font-weight: 500; }

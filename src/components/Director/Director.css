@@ -1,0 +1,39 @@
+
+.director {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 3.5rem;
+  align-items: start;
+}
+.director__photo {
+  width: 100%;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-lg);
+  aspect-ratio: 5/6;
+  object-fit: cover;
+}
+.director__role {
+  color: var(--blue-600);
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+.director__quote {
+  padding: 1.75rem;
+  margin-bottom: 1.5rem;
+  border-left: 4px solid var(--blue-600);
+  background: var(--blue-50);
+}
+[data-theme='dark'] .director__quote { background: rgba(59,130,246,0.1); }
+.director__quote p {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-style: italic;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+.director__quote footer { font-weight: 600; color: var(--blue-700); }
+.director__bio { color: var(--text-muted); line-height: 1.7; }
+@media (max-width: 768px) {
+  .director { grid-template-columns: 1fr; }
+  .director__photo-wrap { max-width: 320px; margin: 0 auto; }
+}
